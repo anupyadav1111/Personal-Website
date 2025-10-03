@@ -1,0 +1,39 @@
+#navigation{
+    text-align: center;
+    background-color: blue;
+   
+}
+.nav{
+    color:#FFFF00;
+    font-size:30px;
+    /* border:2px solid rgb(162, 96, 96); */
+    padding:0;
+    margin-left: 5.7rem;
+    text-decoration: none;
+}
+.nav:hover {
+    color: white; /* Change color on hover */
+    text-decoration: underline;
+}
+body{
+    background: linear-gradient(to right, #858681, #76e880);
+}
+h1{
+    text-align: center;
+    color:black;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+
+}
+#write{
+    font-size: 2em;
+    font-family: cursive;
+    
+}
+.content{
+    display:flex;
+}
+#gif{
+    margin-left: 50px;
+    margin-top: 70px;
+}

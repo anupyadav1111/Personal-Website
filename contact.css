@@ -1,0 +1,42 @@
+#navigation{
+    text-align: center;
+    background-color: blue;
+   
+}
+.nav{
+    color:#FFFF00;
+    font-size:30px;
+    /* border:2px solid rgb(162, 96, 96); */
+    padding:0;
+    margin-left: 5.7rem;
+    text-decoration: none;
+}
+.nav:hover {
+    color: white; /* Change color on hover */
+    text-decoration: underline;
+}
+body{
+    background-color: beige;
+    text-align: center;
+}
+.mail{
+    display: flex;
+    justify-content: center;  /* Centers items horizontally */
+         /* Centers items vertically */
+        
+         
+}
+h2{
+    margin-right: 50px;
+    margin-bottom: 100px;
+    color:blueviolet 
+}
+h1{
+    background-color: aquamarine;
+    font-family:cursive;
+    text-decoration: double;
+}
+#phone{
+color:rgb(224, 101, 19);
+margin-left: 2rem;
+}

@@ -1,0 +1,42 @@
+#intro{
+    display:flex;
+    flex-direction:row;
+    background-color: rgb(172, 217, 146);
+}
+
+#navigation{
+    text-align: center;
+    background-color: blue;
+   
+}
+.nav{
+    color:#FFFF00;
+    font-size:30px;
+    /* border:2px solid rgb(162, 96, 96); */
+    padding:0;
+    margin-left: 5.7rem;
+    text-decoration: none;
+}
+.nav:hover {
+    color: white; /* Change color on hover */
+    text-decoration: underline;
+}
+
+body{
+    background-color: aqua;
+}
+p{
+    font-size: 2em;
+}
+
+    
+
+.name{
+   
+    font-size: 2em;
+    font-weight: 2000;
+}
+h3{
+    font-style: italic;
+   
+}
